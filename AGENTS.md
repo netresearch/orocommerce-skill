@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 
 <!-- Managed by agent: keep sections and order; edit content, not structure. -->
 
@@ -52,7 +52,7 @@
 
 - **SKILL.md**: YAML frontmatter (`name`, `description`, `version`), body **under 500 lines** (the shared validator counts body lines after the frontmatter; it fails past 500 and warns past 300), overflow in `references/`
 - **Code examples**: OroCommerce v6.1 only — PHP 8 attributes, `#[\Override]`, not annotations
-- **Licensing**: Code = MIT, content = CC-BY-SA-4.0, entity = `Netresearch DTT GmbH`
+- **Licensing**: Code = MIT, content = CC-BY-SA-4.0, entity = `Lufox Digital GmbH`
 - **Commits**: Conventional commits format
 - **Skills are independent**: no cross-skill imports or dependencies (testing skills may reference each other in See Also sections as pointers, not imports)
 

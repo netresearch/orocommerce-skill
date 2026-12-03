@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 
 # OroCommerce Skills for Claude Code
 
@@ -67,10 +67,8 @@ This project uses a split license:
 - **Code** (plugin metadata, tooling): [MIT](LICENSE-MIT)
 - **Skill content** (SKILL.md files, reference docs): [CC BY-SA 4.0](LICENSE-CC-BY-SA-4.0)
 
+Copyright (c) 2025-2026 [Lufox Digital GmbH](https://www.lufox.de/)
+
 ## Contributing
 
 Contributions are welcome. Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
-
-## Author
-
-[Netresearch DTT GmbH](https://www.netresearch.de)

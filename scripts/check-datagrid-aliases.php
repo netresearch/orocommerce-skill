@@ -26,7 +26,7 @@ declare(strict_types=1);
  * 2 = usage/input error.
  *
  * SPDX-License-Identifier: MIT
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  */
 
 function fail(string $message): void
