@@ -15,7 +15,7 @@ declare(strict_types=1);
  * Exit codes: 0 = every case passed, 1 = at least one case failed.
  *
  * SPDX-License-Identifier: MIT
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  */
 
 const CHECKER = __DIR__ . '/../scripts/check-datagrid-aliases.php';

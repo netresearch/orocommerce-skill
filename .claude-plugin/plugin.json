@@ -3,8 +3,8 @@
   "version": "1.4.4",
   "description": "OroCommerce v6.1 development and testing guidance — entities, grids, API, workflows, frontend, security, integration, bundle scaffolding, plus Behat integration/e2e/debugging, PHPUnit functional testing, k6 performance, and CI/CD pipelines",
   "author": {
-    "name": "Netresearch DTT GmbH",
-    "url": "https://www.netresearch.de"
+    "name": "Lufox Digital GmbH",
+    "url": "https://www.lufox.de/"
   },
   "license": "(MIT AND CC-BY-SA-4.0)",
   "skills": [
