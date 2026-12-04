@@ -42,17 +42,17 @@ New or changed behaviour of a script needs a test case in the same pull request.
 - **Development tools:** the pre-commit hooks in `.pre-commit-config.yaml`, each pinned to a release tag with `rev:`. pre-commit downloads them from their GitHub repositories.
 - **CI:** the workflows call reusable workflows of netresearch/skill-repo-skill, netresearch/.github and netresearch/typo3-ci-workflows at `@main`; those reusables pin the actions they use to commit SHAs.
 - **Updates:** Renovate (`renovate.json`, organisation preset `netresearch/renovate-config`, with the pre-commit manager enabled) opens pull requests for new hook versions. They pass the same checks as any other pull request.
-- **Selection:** a new dependency is added in a pull request and passes the checks listed below. Its licence must be OSI-approved and compatible with the project licence, as the organisation's [security policy](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings) requires.
+- **Selection:** a new dependency is added in a pull request and passes the checks listed below. Its licence must be OSI-approved and compatible with the project licence, as the organisation's [security policy](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings) requires.
 
 ## Governance and policies
 
-This repository follows the Netresearch organisation policies:
+This repository follows the Lufox organisation policies:
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): ownership, roles, how decisions are made and disputes resolved, and continuity.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): thresholds, deadlines and the exception process for dependency (SCA) and static analysis (SAST) findings.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management): how CI and release credentials are stored, accessed and rotated.
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md): who holds administrative access to this repository and the organisation.
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md): ownership, roles, how decisions are made and disputes resolved, and continuity.
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): thresholds, deadlines and the exception process for dependency (SCA) and static analysis (SAST) findings.
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management): how CI and release credentials are stored, accessed and rotated.
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md): who holds administrative access to this repository and the organisation.
 
 The security assurance case for this repository (threat model, trust boundaries, countermeasures and limits) is in [docs/SECURITY-ASSURANCE.md](docs/SECURITY-ASSURANCE.md).
 
@@ -61,7 +61,7 @@ Checks that run on every pull request to `main`:
 - Skill Validation (`validate.yml`): skill structure, plugin manifest sync, markdownlint, yamllint, actionlint, JSON syntax, plugin and SKILL.md version parity, ShellCheck at severity style, ruff and checkpoint schemas.
 - Eval Validation (`eval-validate.yml`), Harness Verification (`harness-verify.yml`) and Skill Tests (`tests.yml`).
 - SonarCloud Code Analysis (SonarCloud automatic analysis, configured outside this repository), the DCO check and the CodeRabbit review status. Code scanning reports the CodeQL and SonarCloud results again as the `CodeQL` and `SonarCloud` check runs. GitHub secret scanning with push protection is enabled as a repository setting.
-- Security (`security.yml`): Betterleaks secret scanning of the git history, zizmor on the workflow files, Dependency Review, Composer Audit with Opengrep SAST through netresearch/typo3-ci-workflows, and CodeQL analysis of the workflow files (`codeql / Analyze (actions)`). Dependency Review runs on pull requests only. The organisation's [static analysis rule](https://github.com/netresearch/.github/blob/main/SECURITY.md#static-analysis-sast) applies to the Opengrep findings.
+- Security (`security.yml`): Betterleaks secret scanning of the git history, zizmor on the workflow files, Dependency Review, Composer Audit with Opengrep SAST through netresearch/typo3-ci-workflows, and CodeQL analysis of the workflow files (`codeql / Analyze (actions)`). Dependency Review runs on pull requests only. The organisation's [static analysis rule](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#static-analysis-sast) applies to the Opengrep findings.
 - Lint (`lint.yml`), a second call of the Skill Validation workflow next to `validate.yml`, and Template drift (`check-template-drift.yml`), which fails when a file governed by the organisation's skill template differs from it. `eval-validate.yml` and `harness-verify.yml` are listed under `intentional-drift` in `.github/template.yaml` and keep their own job names, because those are required status checks.
 - Labeler (`labeler.yml`), which applies the labels defined in `.github/labeler.yml` to the pull request. It runs on `pull_request_target` and does not check out the pull request code.
 - Auto-merge dependency PRs (`auto-merge-deps.yml`), skipped unless Renovate or Dependabot opened the pull request, and for pull requests labelled `deps-major` or `deps-no-automerge`.

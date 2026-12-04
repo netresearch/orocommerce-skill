@@ -29,7 +29,7 @@ A Claude Code plugin providing 14 domain-specific skills for OroCommerce v6.1 de
 ### Claude Code Marketplace
 
 ```bash
-/plugin marketplace add netresearch/claude-code-marketplace
+/plugin marketplace add lufox-digital/claude-code-marketplace
 /plugin install orocommerce@netresearch-claude-code-marketplace
 ```
 
@@ -38,7 +38,7 @@ A Claude Code plugin providing 14 domain-specific skills for OroCommerce v6.1 de
 Clone this repository into your Claude Code plugins directory:
 
 ```bash
-git clone https://github.com/netresearch/orocommerce-skill.git ~/.claude/plugins/orocommerce-skills
+git clone https://github.com/lufox-digital/orocommerce-skill.git ~/.claude/plugins/orocommerce-skills
 ```
 
 ### Composer (for OroCommerce projects)
@@ -46,7 +46,7 @@ git clone https://github.com/netresearch/orocommerce-skill.git ~/.claude/plugins
 The package is not published on Packagist, so add this repository as a VCS repository first. The skills are registered by the `netresearch/composer-agent-skill-plugin` Composer plugin, which must be allowed and asked to trust the package:
 
 ```bash
-composer config repositories.orocommerce-skill vcs https://github.com/netresearch/orocommerce-skill
+composer config repositories.orocommerce-skill vcs https://github.com/lufox-digital/orocommerce-skill
 composer config allow-plugins.netresearch/composer-agent-skill-plugin true
 composer require netresearch/orocommerce-skill
 composer skills:trust netresearch/orocommerce-skill
@@ -54,7 +54,7 @@ composer skills:trust netresearch/orocommerce-skill
 
 ## Related resources
 
-- [oroinc/ai-upgrade](https://github.com/oroinc/ai-upgrade) — Oro's own Claude Code upgrade kit (package + project upgrade pipelines, 6.1 → 7.0 BC corpus). Complements these domain skills for major-version upgrade work; the Netresearch bundle-upgrade workflow lives in the internal `oro-bundle-upgrade-skill`.
+- [oroinc/ai-upgrade](https://github.com/oroinc/ai-upgrade) — Oro's own Claude Code upgrade kit (package + project upgrade pipelines, 6.1 → 7.0 BC corpus). Complements these domain skills for major-version upgrade work; the Lufox bundle-upgrade workflow lives in the internal `oro-bundle-upgrade-skill`.
 
 ## Requirements
 
