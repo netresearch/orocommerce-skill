@@ -3,7 +3,7 @@
 
 # Security assurance case — orocommerce-skill
 
-This document states what a user can expect from this repository in terms of security, and argues why that expectation holds. Every claim names the file that implements it. Reporting a vulnerability: see the [security policy](https://github.com/netresearch/.github/blob/main/SECURITY.md). Components: [ARCHITECTURE.md](ARCHITECTURE.md).
+This document states what a user can expect from this repository in terms of security, and argues why that expectation holds. Every claim names the file that implements it. Reporting a vulnerability: see the [security policy](https://github.com/lufox-digital/.github/blob/main/SECURITY.md). Components: [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ## What the repository ships
 
@@ -64,5 +64,5 @@ The repository ships no server component, no container image, no compiled code a
 - The checker covers one pitfall: `data_name` aliases in `filters` and `sorters`. It does not validate a `datagrids.yml` as YAML, does not resolve `extends` or `extended_from`, skips grids without a recognised `from`/`join` alias, and does not read the flow-mapping form `field: { data_name: ... }`. Exit 0 is not evidence that a grid is correct.
 - The checker prints alias names from `alias:` values as they appear in the file.
 - `verify-harness.sh` reports on documentation consistency; it is not a security check.
-- On pull requests, `security.yml` runs Betterleaks secret scanning, zizmor, Dependency Review, Composer Audit with Opengrep SAST (organisation rule: [static analysis](https://github.com/netresearch/.github/blob/main/SECURITY.md#static-analysis-sast)), and CodeQL (workflow files only); SonarCloud automatic analysis runs on pull requests, and GitHub secret scanning with push protection is enabled, both configured outside the repository.
+- On pull requests, `security.yml` runs Betterleaks secret scanning, zizmor, Dependency Review, Composer Audit with Opengrep SAST (organisation rule: [static analysis](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#static-analysis-sast)), and CodeQL (workflow files only); SonarCloud automatic analysis runs on pull requests, and GitHub secret scanning with push protection is enabled, both configured outside the repository.
 - Security fixes follow the supported-versions rules of the organisation's security policy; older releases may not receive them.
