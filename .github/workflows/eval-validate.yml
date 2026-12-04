@@ -13,6 +13,6 @@ permissions: {}
 
 jobs:
   eval:
-    uses: netresearch/skill-repo-skill/.github/workflows/eval-validate.yml@main
+    uses: lufox-digital/skill-repo-skill/.github/workflows/eval-validate.yml@main
     permissions:
       contents: read
